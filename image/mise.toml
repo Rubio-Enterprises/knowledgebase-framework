@@ -6,7 +6,7 @@ python = "3.15.2"
 "aqua:jqlang/jq" = "1.8.2"
 rust = { version = "1.100.1", profile = "minimal" }
 "cargo:okf" = { version = "0.3.0", default-features = false, features = "validator" }
-"pipx:check-jsonschema" = "0.39.0"
+"pipx:check-jsonschema" = "0.40.0"
 "npm:likec4" = "1.61.1"
 "npm:playwright" = "1.65.2"
 # The tests render the Shell with copier, as a knowledgebase owner does.

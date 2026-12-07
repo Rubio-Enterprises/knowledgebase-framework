@@ -3,7 +3,7 @@ revision = 5
 requires-python = ">=3.11"
 
 [options]
-exclude-newer = "2026-11-24T06:08:16.324205198Z"
+exclude-newer = "2026-12-06T22:04:59.089289623Z"
 
 [[package]]
 name = "attrs"
@@ -172,7 +172,7 @@ wheels = [
 
 [[package]]
 name = "check-jsonschema"
-version = "0.39.0"
+version = "0.40.0"
 source = { registry = "https://pypi.org/simple/" }
 dependencies = [
     { name = "click" },
@@ -181,9 +181,9 @@ dependencies = [
     { name = "requests" },
     { name = "ruamel-yaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ad/0a/3d9da039817af8344be3e5502457c91b84dfd774792f48cef434c81af15e/check_jsonschema-0.39.0.tar.gz", hash = "sha256:33340a2f885e207411c7a7d1db0a052ba24a4e58c92a47f54231e4a128af2764", size = 504387, upload-time = "2026-10-26T20:20:27.675Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c2/51/d05df6f5cec15697731d959957c87a169825009d662c02ba9109ba237002/check_jsonschema-0.40.0.tar.gz", hash = "sha256:b32fbdbd4f175d97ab0df45740744b77ec76388d8fd675ad2acd3cb3d7ff1010", size = 531776, upload-time = "2026-11-28T05:45:27.906Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/06/e9/644e47c8b929f14cbda2b6779be047caa2098cc06f8bd7e04e8c62416cdc/check_jsonschema-0.39.0-py3-none-any.whl", hash = "sha256:14ce5c94871c551268ea948ffe21e9f1464dc48fb20bf9a4c13deeaaf756cf9b", size = 485805, upload-time = "2026-10-26T20:20:25.662Z" },
+    { url = "https://files.pythonhosted.org/packages/1c/5a/80e86c688d97dff433c120737ec504d30a813882d49ed359f755c45535af/check_jsonschema-0.40.0-py3-none-any.whl", hash = "sha256:de13f93e4a6c560244ef51fdcd2f37c84fa191113ad5056295973f84bda0c6bb", size = 513264, upload-time = "2026-11-28T05:45:26.557Z" },
 ]
 
 [[package]]
@@ -197,11 +197,11 @@ wheels = [
 
 [[package]]
 name = "idna"
-version = "3.20"
+version = "3.21"
 source = { registry = "https://pypi.org/simple/" }
-sdist = { url = "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz", hash = "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44", size = 216463, upload-time = "2026-09-17T14:11:04.752Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz", hash = "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb", size = 225738, upload-time = "2026-12-04T01:41:56.416Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl", hash = "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c", size = 69583, upload-time = "2026-09-17T14:11:03.168Z" },
+    { url = "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl", hash = "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7", size = 69750, upload-time = "2026-12-04T01:41:55.252Z" },
 ]
 
 [[package]]
@@ -240,7 +240,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "check-jsonschema", specifier = "==0.39.0" }]
+requires-dist = [{ name = "check-jsonschema", specifier = "==0.40.0" }]
 
 [[package]]
 name = "referencing"
