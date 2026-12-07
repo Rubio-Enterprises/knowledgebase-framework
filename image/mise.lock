@@ -67,6 +67,7 @@ specifiers = ["1.65.2"]
 version = "0.40.0"
 backend = "pipx:check-jsonschema"
 specifiers = ["0.40.0"]
+uv = { path = ".mise/locks/pipx-check-jsonschema/0.40.0", digest = "sha256:23960d00ce8b42612f914a297e47375bcde40be5618226ef24026cca11a55d90" }
 
 [[tools."pipx:copier"]]
 version = "9.19.1"
