@@ -1,7 +1,7 @@
 # Repository toolchain pins only, installed by Dockerfile
 # Check tools are supplied by base at /opt/standards
 [tools]
-node = "26.13.1"
+node = "26.14.0"
 python = "3.14.7"
 "aqua:jqlang/jq" = "1.8.2"
 rust = { version = "1.100.1", profile = "minimal" }
