@@ -73,7 +73,7 @@ uv = { path = ".mise/locks/pipx-check-jsonschema/0.39.0", digest = "sha256:1d690
 version = "9.19.1"
 backend = "pipx:copier"
 specifiers = ["9.19.1"]
-uv = { path = ".mise/locks/pipx-copier/9.19.1", digest = "sha256:877fa9027c82de16c7ff0a93db4150a603d9eea93b2d10b74564930206671209" }
+uv = { path = ".mise/locks/pipx-copier/9.19.1", digest = "sha256:95261bf25081fd6a8a18978f0da2462b6ed471064f4e77697223da2f6196fa63" }
 
 [[tools.python]]
 version = "3.15.2"
