@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.1](https://github.com/Rubio-Enterprises/knowledgebase-framework/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **shell:** pin python 3.15.2 for new knowledgebases and track it ([#113](https://github.com/Rubio-Enterprises/knowledgebase-framework/issues/113)) ([7e43195](https://github.com/Rubio-Enterprises/knowledgebase-framework/commit/7e431954d76de1d3ff4574165712d4df0f153190))
+
 ## [3.0.0](https://github.com/Rubio-Enterprises/knowledgebase-framework/compare/v2.1.0...v3.0.0) (2026-11-24)
 
 
