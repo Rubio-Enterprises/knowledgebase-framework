@@ -3,5 +3,17 @@
   "extends": ["github>Rubio-Enterprises/.github"],
   "devcontainer": {
     "managerFilePatterns": ["/(^|/)\\.devcontainer/devcontainer\\.json$/"]
-  }
+  },
+  "customManagers": [
+    {
+      "description": "shell/setup.sh copies shell/image-pins.toml into a new knowledgebase's image/mise.toml, so its Python pin is the one each new dev image starts on. The org preset's mise manager reads only image/mise.toml, so track this line the way the preset tracks a Dockerfile Python pin: the same depName, datasource and package put it in the preset's python runtime group with image/mise.toml's Python and under its Python minor hold. The other pins in the file mirror hooks/knowledgebase.sh and move with it by hand.",
+      "customType": "regex",
+      "managerFilePatterns": ["/^shell/image-pins\\.toml$/"],
+      "matchStrings": ["(?m)^python = \"(?<currentValue>\\d+\\.\\d+\\.\\d+)\"[ \\t]*$"],
+      "depNameTemplate": "python",
+      "packageNameTemplate": "python/cpython",
+      "datasourceTemplate": "github-tags",
+      "extractVersionTemplate": "^v(?<version>\\S+)"
+    }
+  ]
 }
