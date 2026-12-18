@@ -58,10 +58,10 @@ backend = "npm:likec4"
 specifiers = ["1.61.1"]
 
 [[tools."npm:playwright"]]
-version = "1.65.2"
-aube = { path = ".mise/locks/npm-playwright/1.65.2", digest = "sha256:bc90e3e82770ea7be99b7806f4da626511eb4aae7cd219a920060fd93c65e374" }
+version = "1.66.0"
+aube = { path = ".mise/locks/npm-playwright/1.66.0", digest = "sha256:2d232890331a2393dca5384ad1ca266fec7bc94d3941db8bef7b80fe3e06fff0" }
 backend = "npm:playwright"
-specifiers = ["1.65.2"]
+specifiers = ["1.66.0"]
 
 [[tools."pipx:check-jsonschema"]]
 version = "0.40.0"
