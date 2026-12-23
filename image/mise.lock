@@ -52,10 +52,10 @@ checksum = "sha256:6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be
 url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
 
 [[tools."npm:likec4"]]
-version = "1.61.1"
-aube = { path = ".mise/locks/npm-likec4/1.61.1", digest = "sha256:b2994d6ed570ec5c653f013ec37ec248db8cb6aac2e02c91dd1a0add8f5a395c" }
+version = "1.62.0"
+aube = { path = ".mise/locks/npm-likec4/1.62.0", digest = "sha256:f589958eeb0c48397a4ffa504806d86e43ec5a58944e5b27dc4ec3748a401210" }
 backend = "npm:likec4"
-specifiers = ["1.61.1"]
+specifiers = ["1.62.0"]
 
 [[tools."npm:playwright"]]
 version = "1.66.0"
